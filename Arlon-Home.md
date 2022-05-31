@@ -12,3 +12,6 @@ A complete cluster includes:
 * Kubernetes Add-ons: CoreDNS, Prometheus, MetricsServer
 * Kubernetes Objects such as RBAC, Pod Security, Network Polices
 * Applications: Platform Applications (Redis, Kafka, Elastic) &/Or Business Business
+
+<img width="1157" alt="image-20220114-020129" src="https://user-images.githubusercontent.com/51425288/171287950-03f58aa6-6b17-488c-9cad-2169bd64c917.png">
+
