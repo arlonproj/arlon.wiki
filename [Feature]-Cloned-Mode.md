@@ -24,10 +24,10 @@ When a cluster is created using cloned mode the clusterSpec and the Profile are 
 &nbsp;&nbsp;&nbsp;&nbsp;      ------> Network Policy  
 
 
+![Screen Shot 2022-06-01 at 1 09 53 PM](https://user-images.githubusercontent.com/51425288/171492664-6cd85192-8a44-47b8-a33c-c8a9a40785eb.png)
 
 
 
 
 
-![Screen Shot 2022-06-01 at 12 49 49 PM](https://user-images.githubusercontent.com/51425288/171489581-b7921d2e-df13-4e8c-916f-366ebc103a10.png)
 
