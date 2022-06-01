@@ -22,3 +22,8 @@ The Argo integrated Diff compares apps, https://argo-cd.readthedocs.io/en/stable
 
 As the cluster may not be running an existing ArgoCD App the Diff will need to work outside of the argocd platform.
 
+# Diff Engine
+Diff is a feature that works once a Profile is applied to a cluster and enhances ArgoCDs built-in Diff capabilities in one significant way; it allows a diff to be executed between any objects. Not just the App and it's Source. 
+For example, a users could ask `"how is Redis on Cluster A different from Cluster C"` OR `"how is Kafka on Cluster B different to the bundle thats being using on Cluster D"`
+
+By expanding diff to work outside of the App to Source relationship users are better positioned to understand disparate environments at scale. 
