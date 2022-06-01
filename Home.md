@@ -6,8 +6,13 @@ Use the links below to navigate around the wiki.
 
 [About Arlon](https://github.com/arlonproj/arlon/wiki/Arlon-Home)
 
+##Arlon Stages/Lifecycle 
 
-'2022/06/01' -> Arlon Proof of Concept is available for testing. 
+- [ ] `2022/06/01` - > 🚧 Scale & Usability 
+
+✅ `2022/04/01` -> Arlon Proof of Concept 
+
+[Arlon PoC](https://github.com/arlonproj/arlon/wiki/Arlon-PoC) is available for testing. 
 
 <img width="971" alt="image-20220114-031452" src="https://user-images.githubusercontent.com/51425288/171508441-d630ebb9-60f6-4d52-83b2-99e7c25d55a2.png">
 
