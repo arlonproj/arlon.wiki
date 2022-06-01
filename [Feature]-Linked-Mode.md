@@ -1,4 +1,4 @@
-Linked Mode - ClusterSpec & Profile
+# Linked Mode - ClusterSpec & Profile
 To allow multiple clusters to operate based on a single clusterSpec and a single Profile we need to create a "Linked" mode whereby multiple clusters can be created, OR added after the fact to a Profile and/or clusterSpec. 
 
 Linked Mode should enable the following outcome: 
