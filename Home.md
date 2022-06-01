@@ -16,6 +16,7 @@ Use the links below to navigate around the wiki.
 ## Arlon Stages/Lifecycle 
 
 - [ ] `2022/06/01` - > 🏗️ Scale & Usability 
+> The current focus of Arlon is on adapting design decisions made in the PoC to be more gitOps compliant, support ClusterAPI CRs directly and enhance the CLI with context management. 
 
 ✅ `2022/04/01` -> Arlon Proof of Concept 
 
