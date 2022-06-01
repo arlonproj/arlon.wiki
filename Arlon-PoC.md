@@ -23,6 +23,7 @@ A command line tool would need to be distributes within an organization, Vs an A
 A command line tool provides no audit capabilities such that enterprises will have no means of tracing its use.
 
 
+<img width="971" alt="image-20220114-031452" src="https://user-images.githubusercontent.com/51425288/171510198-141f5eba-2424-4be1-99c2-1605d4bb3acd.png">
 
 
 
