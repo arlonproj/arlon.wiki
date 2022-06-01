@@ -1,6 +1,6 @@
 
 # ArgoCD
-ArgoCD is a Kubernetes Native continues deployment engine that leverages application manifests that are stored in a Git repository to deploy users apps into a Kubernetes cluster. 
+[ArgoCD](https://argo-cd.readthedocs.io/en/latest/) is a Kubernetes Native continues deployment engine that leverages application manifests that are stored in a Git repository to deploy users apps into a Kubernetes cluster. 
 Arlon’s primary link to ArgoCD are Arlon Profiles which consist of independent, reusable units of configuration, Arlon Bundle. Example: a  set of RBAC rules, a cluster add-on, or an application. A profile is a set of bundles. . Arlon constructs an argocd app-of-apps tree in Git from the cluster spec, profile, and bundles,  it leverages the app-of-apps pattern, it doesn't try to replace it
  
 # Workspace Repository
