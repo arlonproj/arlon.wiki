@@ -1,7 +1,7 @@
 To build on the prototype Arlon is now working towards a more user friendly and scalable tool. The prototype has the following limitations:  
 1. A user must build a cluster, and then install and configure ArgoCD, CAPI and Arlon  
 2. The user must manually build the CLI for their desktop OS  
-3. The user must install ArgoCD CLI and connect to ArgoCD   
+3. The user must install ArgoCD CLI and connect to ArgoCD && have Github CLI installed    
 4. The CLI leverages the users current Kubectl Context   
 5. The CLI leverages the users current argoCD CLI   
 6. The user needs to manually extract a secret to connect Arlon Controller to ArgoCD   
@@ -26,6 +26,7 @@ The future Arlon experience must enable the following user experience
 5.  Arlon should not use ArgoCD context/auth 
 6.  Arlon should not use the users Kubeconfig for cluster context/auth 
 7.  Arlon CLI should not rely on ANY users environment variables
+8.  Users should not need to have Gihub CLI installed.
 
 
 
