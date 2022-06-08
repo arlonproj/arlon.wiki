@@ -13,7 +13,7 @@ To build on the prototype Arlon is now working towards a more user friendly and 
 9. Arlon stores ClusterSpecs and bundles inside the K8s cluster breaking the GitOps paradigm 
 10. Arlon only supports a subset of ClusterAPI configurations, significantly impacting its viability. 
 
-### The Ideal UX
+# The Ideal UX
 The future Arlon experience must enable the following user experience  
 1. All ClusterSpec, bundles and profiles need to be stored in Git  
 2. The User should not need to build/compile the CLI. It should be available via popular package managers such Brew  
@@ -31,6 +31,16 @@ The future Arlon experience must enable the following user experience
 
 # User Workflow Examples
 
+
+#### Arlon Setup
+The following are high level steps a user should be able to use to setup Arlon
+1. User builds/selected their management cluster 
+2. User downloads Arlon CLI 
+3. User runs `arlon bootstrap -c /usr/me/.kube/config` 
+    * The cluster has Arlon, ArgoCD and ClusterAPI Installed
+4. User runs `arlon cloud configure aws` 
+    * ClusterAPI is setup to work with the users AWS account 
+5. User runs `arlon clusterSpec create 
 
   
 
