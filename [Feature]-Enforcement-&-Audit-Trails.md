@@ -18,4 +18,6 @@ When a user creates a cluster they should be able to specify if the cluster is g
     *  When ArgoCD Sync, replace, repair, prune actions are made, either manually or automated
   Audits should store a history of the Diff, at a minimum the actual Diff (which lines were not matching) 
 
+Audit logs should be saved in Arlon and support sending the events to an external system via at a minimum web hook. 
+
 
