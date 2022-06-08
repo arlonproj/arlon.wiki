@@ -18,9 +18,18 @@ The future Arlon experience must enable the following user experience
 1. All ClusterSpec, bundles and profiles need to be stored in Git  
 2. The User should not need to build/compile the CLI. It should be available via popular package managers such Brew  
 3. Users should be able to use Arlon to bootstrap/setup their management cluster such that they don't need to install ArgoCD, Arlon and ClusterAPI  
-4. Git for storing ClusterSpec, Bundles, Profiles: Arlon should connect to Git and read a list of repositories from the users Git and allow them to select or enter any repository that is then used as the repo where ClusterSpec, Bundles and Profiles are written  
-5.Git for writing a Clusters' running objects: Arlon should connect to Git and read a list of repositories from the users Git and allow them to select or enter any repository that is then used as the repo where each created or imported cluster's own  ClusterSpec, Bundles and Profiles are written for use at runtime. (this is primarily required for Cloned Clusters)  
-6. 
+
+4. Arlon should be able to read/write to git
+    * Git for storing ClusterSpec, Bundles, Profiles: Arlon should connect to Git and read a list of repositories from the users Git and allow them to select or enter any repository that is then used as the repo where ClusterSpec, Bundles and Profiles are written  
+    * Git for writing a Clusters' running objects: Arlon should connect to Git and read a list of repositories from the users Git and allow them to select or enter any repository that is then used as the repo where each created or imported cluster's own  ClusterSpec, Bundles and Profiles are written for use at runtime. (this is primarily required for Cloned Clusters)  
+
+5.  Arlon should not use ArgoCD context/auth 
+6.  Arlon should not use the users Kubeconfig for cluster context/auth 
+7.  Arlon CLI should not rely on ANY users environment variables
+
+
+
+# User Workflow Examples
 
 
   
