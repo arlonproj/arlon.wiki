@@ -11,13 +11,41 @@ Use the links below to navigate around the wiki.
 🚧 [Linked Mode](https://github.com/arlonproj/arlon/wiki/%5BFeature%5D-Linked-Mode)  
 ⛔ [Cloned Mode](https://github.com/arlonproj/arlon/wiki/%5BFeature%5D-Cloned-Mode)  
 ⛔ [Notifications](https://github.com/arlonproj/arlon/wiki/%5BFeature%5D-Notifications)  
-⛔  [Diff](https://github.com/arlonproj/arlon/wiki/%5BFeature%5D-Diff-&-Pre-Flight-Checks)  
+⛔ [Diff](https://github.com/arlonproj/arlon/wiki/%5BFeature%5D-Diff-&-Pre-Flight-Checks)  
 
 
-## Arlon Stages/Lifecycle 
+### Issue Sizing and Time Estimates 
 
-- [ ] `2022/06/01` - > 🏗️ Scale & Usability 
+Name | Effort estimate in man weeks
+-- | --
+XS | 0.5
+S | 1
+M | 2
+L | 3
+XL | 4
+XXL | 6
+
+</google-sheets-html-origin>
+
+
+
+# Arlon Stages/Lifecycle 
+
+## Active
+- [ ] 0.9.0 - > 🏗️ 
+> https://github.com/arlonproj/arlon/milestone/1
 > The current focus of Arlon is on adapting design decisions made in the PoC to be more gitOps compliant, support ClusterAPI CRs directly and enhance the CLI with context management. 
+> Feature Goals: Bootstrap and the full ClusterAPI for AWS.
+
+### Future
+Each future release is planned out to an 8 week cycle. Releases may be rescoped in length based on effort estimates. 
+- [ ] 0.10.0 - >  
+- [ ] 0.11.0 - > 
+- [ ] 0.12.0 - > 
+- [ ] 0.13.0 - > 
+
+
+### Closed 
 
 ✅ `2022/04/01` -> Arlon Proof of Concept 
 
