@@ -11,8 +11,8 @@ Use the links below to navigate around the wiki.
 🚧 [Linked Mode](https://github.com/arlonproj/arlon/wiki/%5BFeature%5D-Linked-Mode)  
 ⛔ [Cloned Mode](https://github.com/arlonproj/arlon/wiki/%5BFeature%5D-Cloned-Mode)  
 ⛔ [Notifications](https://github.com/arlonproj/arlon/wiki/%5BFeature%5D-Notifications)  
-⛔ [Diff](https://github.com/arlonproj/arlon/wiki/%5BFeature%5D-Diff-&-Pre-Flight-Checks)  
-
+⛔ [Diff and Pre-flight Checks](https://github.com/arlonproj/arlon/wiki/%5BFeature%5D-Diff-&-Pre-Flight-Checks)  
+⛔ [Enforcement Modes](https://github.com/arlonproj/arlon/wiki/%5BFeature%5D-Enforcement-&-Audit-Trails)
 
 ### Issue Sizing and Time Estimates 
 
@@ -39,10 +39,14 @@ XXL | 6
 
 ### Future
 Each future release is planned out to an 8 week cycle. Releases may be rescoped in length based on effort estimates. 
-- [ ] 0.10.0 - >  
-- [ ] 0.11.0 - > 
-- [ ] 0.12.0 - > 
-- [ ] 0.13.0 - > 
+- [ ] 0.10.0 - > ⏳
+> https://github.com/arlonproj/arlon/milestone/5 
+- [ ] 0.11.0 - > 🗓️
+> https://github.com/arlonproj/arlon/milestone/7
+- [ ] 0.12.0 - > 🗓️
+> https://github.com/arlonproj/arlon/milestone/8
+- [ ] 0.13.0 - > 🗓️
+> https://github.com/arlonproj/arlon/milestone/9
 
 
 ### Closed 
