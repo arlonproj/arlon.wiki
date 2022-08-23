@@ -11,10 +11,22 @@ Arlon allows you to build templated clusters in any cloud, complete with applica
 
 Imagine this. 
 ``` You want to operate 8 identical clusters across 5 AWS regions, the only parameters that should change are the cluster names and the regions they're deployed in, and thats it. You also need them to be deployed and contain several critical platform applications, such as Kafka, Redis, FluentBit, Elastic and Kibana. Finally, you want everything to bet GitOps compliant, that is, defined as Yaml (or Helm, Kustomize) stored in your git repository and deployed from there. This includes the clusters specification (Cloud, Region, Instance Types, Nodes Pools, K8s Version, CNI, + the unique changes like the clusters name) and the applications you want to install. You also want to ensure that any changes on the clusters are reverted to the declared state thats in Git and that any intentional changes in Git are applied to all clusters simultaneously and consistently. ```
-Thats a lot to manage! 
+
+**Thats a lot to manage!**
+
 First, how do you create the clusters?? EKS CTL? Terraform? EKS Console? none of these are GitOps compliant. Sure you can store the inputs to Terraform and EKS CTL in a Git repo, but you either need to script or manually apply the changes, and this is only the first cluster! How do you leverage a single configuration and template the values? You can use Kustimize but now you have to manage the files, and integrate them with Terraform or EKS CTL. 
+
 Next you need to automate deploying the platform applications and Kubernetes policies. To do this you need a continuous deployment tool, one way to do this is use Terraform (with the issues above) and add Flux or maybe Argo into each cluster, creating more to manage. Or operate a central tools cluster with ArgoCD running and once each cluster is built write a script to automate connecting them. Or just do it manually, but this breaks the GitOps approach. 
+
 Then come the apps, if their application manifests are in Git already then you don't have much to do. Just define the ArgoCD app or Flux deployment and go. 
+
+What happens when you want to change the cluster, maybe add a new node pool? Do you change that once or in multiple files? 
+What happens when you have a new platform app you want to deploy to all the clusters? 
+What happens when you want to add a new cluster in a new region? 
+Or, what happens when one of the clusters starts misbehaving?? do you troubleshoot, or just 'click' go, wait for the new cluster to be ready and cut the traffic over. 
+
+**This is what Arlon is being built to solve** 
+Define the cluster, your applications and all the Kubernetes polices in Git, and then use open source tools to manage the entire lifecycle of the cluster, in any cloud, the applications you deploy and the policies the cluster must run with. All without the need to manually create and template each of the objects.  
 
 
 
