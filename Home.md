@@ -94,6 +94,3 @@ XXL | 6
 
 
 
-
-<img width="971" alt="image-20220114-031452" src="https://user-images.githubusercontent.com/51425288/171508441-d630ebb9-60f6-4d52-83b2-99e7c25d55a2.png">
-
