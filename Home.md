@@ -42,29 +42,14 @@ Arlon allows you to define the cluster, your applications and all the Kubernetes
 Use the links below to navigate around the wiki. 
 
 [Read more about Arlon](https://github.com/arlonproj/arlon/wiki/About-Arlon)
+
 **Read about the core Arlon features:**
+
 🚧 [Linked Mode](https://github.com/arlonproj/arlon/wiki/%5BFeature%5D-Linked-Mode)  
 ⛔ [Cloned Mode](https://github.com/arlonproj/arlon/wiki/%5BFeature%5D-Cloned-Mode)  
 ⛔ [Notifications](https://github.com/arlonproj/arlon/wiki/%5BFeature%5D-Notifications)  
 ⛔ [Diff and Pre-flight Checks](https://github.com/arlonproj/arlon/wiki/%5BFeature%5D-Diff-&-Pre-Flight-Checks)  
 ⛔ [Enforcement Modes](https://github.com/arlonproj/arlon/wiki/%5BFeature%5D-Enforcement-&-Audit-Trails)
-
-### Want to help build Arlon or looking to understand when a feature will land?
-
-The table below contains the effort scope for issue sizing and time estimates 
-
-Name | Effort estimate in man weeks
--- | --
-XS | 0.5
-S | 1
-M | 2
-L | 3
-XL | 4
-XXL | 6
-
-</google-sheets-html-origin>
-
-
 
 # Arlon Stages/Lifecycle 
 
@@ -92,6 +77,23 @@ Each future release is planned out to an 8 week cycle. Releases may be rescoped 
 
 * [Arlon PoC](https://github.com/arlonproj/arlon/wiki/Arlon-PoC) is available for testing. 
 > The Arlon PoC is a prototype client tool that works with ClusterAPI, argoCD and a cluster-side controller that will build clusters in EKS based on three base objects leveraging git as the declared source of truth. The objects include: clusterSpec (ClusterAPI or CrossPlane - Cloud, K8s version, nodes, SSH Keys), Bundles (Applications or K8s Objects) and Profiles (list of bundles).  
+
+
+### Want to help build Arlon or looking to understand when a feature will land?
+
+The table below contains the effort scope for issue sizing and time estimates 
+
+Name | Effort estimate in man weeks
+-- | --
+XS | 0.5
+S | 1
+M | 2
+L | 3
+XL | 4
+XXL | 6
+
+
+
 
 <img width="971" alt="image-20220114-031452" src="https://user-images.githubusercontent.com/51425288/171508441-d630ebb9-60f6-4d52-83b2-99e7c25d55a2.png">
 
