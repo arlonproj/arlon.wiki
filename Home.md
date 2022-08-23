@@ -7,13 +7,14 @@ This wiki captures key facts about Arlon, feature specifications and discussions
 
 
 # What is Arlon? 
-Arlon allows you to build templated clusters in any cloud, complete with applications, Kubernetes Policies (RBAC, Network, Security) all from Git using [Cluster API](https://cluster-api.sigs.k8s.io/) (CAPI) and [ArgoCD](https://argo-cd.readthedocs.io/en/stable/). Arlon is the glue that brings brings CAPI and ArgoCD together, but it doesn't stop there. Arlon is the command and control, it's the service you interact with and the service that keeps everything operating. 
+Arlon allows you to build templated clusters in any cloud, complete with applications and Kubernetes Policies (RBAC, Network, Security), all from Git using [Cluster API](https://cluster-api.sigs.k8s.io/) (CAPI) and [ArgoCD](https://argo-cd.readthedocs.io/en/stable/). Arlon is the glue that brings brings CAPI and ArgoCD together, but it doesn't stop there. Arlon is the command and control, it's the service you interact with and the service that keeps everything operating and reconciled. 
 
 Imagine this. 
 
-``` bash You want to operate 8 identical clusters across 5 AWS regions, the only parameters that should change are the cluster names and the regions they're deployed in, and thats it. You also need them to be deployed and contain several critical platform applications, such as Kafka, Redis, FluentBit, Elastic and Kibana. Finally, you want everything to bet GitOps compliant, that is, defined as Yaml (or Helm, Kustomize) stored in your git repository and deployed from there. This includes the clusters specification (Cloud, Region, Instance Types, Nodes Pools, K8s Version, CNI, + the unique changes like the clusters name) and the applications you want to install. You also want to ensure that any changes on the clusters are reverted to the declared state thats in Git and that any intentional changes in Git are applied to all clusters simultaneously and consistently. ```
 
-**Thats a lot to manage!**
+> You want to operate 8 identical clusters across 5 AWS regions, the only parameters that should change are the cluster names and the regions they're deployed in, and thats it. You also need them to be deployed and contain several critical platform applications, such as Kafka, Redis, FluentBit, Elastic and Kibana. Finally, you want everything to bet GitOps compliant, that is, defined as Yaml (or Helm, Kustomize) stored in your git repository and deployed from there. This includes the clusters specification (Cloud, Region, Instance Types, Nodes Pools, K8s Version, CNI, + the unique changes like the clusters name) and the applications you want to install. You also want to ensure that any changes on the clusters are reverted to the declared state thats in Git and that any intentional changes in Git are applied to all clusters simultaneously and consistently. 
+
+***Thats a lot to manage!***
 
 First, how do you create the clusters?? EKS CTL? Terraform? EKS Console? none of these are GitOps compliant. Sure you can store the inputs to Terraform and EKS CTL in a Git repo, but you either need to script or manually apply the changes, and this is only the first cluster! How do you leverage a single configuration and template the values? You can use Kustimize but now you have to manage the files, and integrate them with Terraform or EKS CTL. 
 
@@ -26,25 +27,27 @@ What happens when you have a new platform app you want to deploy to all the clus
 What happens when you want to add a new cluster in a new region? 
 Or, what happens when one of the clusters starts misbehaving?? do you troubleshoot, or just 'click' go, wait for the new cluster to be ready and cut the traffic over. 
 
-**This is what Arlon is being built to solve** 
-Define the cluster, your applications and all the Kubernetes polices in Git, and then use open source tools to manage the entire lifecycle of the cluster, in any cloud, the applications you deploy and the policies the cluster must run with. All without the need to manually create and template each of the objects.  
+### This is what Arlon is being built to solve
+
+Completely automated cluster management that builds complete clusters; not just the infrastructure, the cluster, your critical applications and the policies you need. Arlon delivers more functionality than terraform and as is as powerful as continuous delivery.  
+Arlon allows you to define the cluster, your applications and all the Kubernetes polices in Git, and then use open source tools to manage the entire lifecycle of the cluster, in any cloud, including the applications you deploy and the policies the cluster must run with. All without the need to manually create and template each of the objects.  
 
 
-
+***
 
 Use the links below to navigate around the wiki. 
 
-[About Arlon](https://github.com/arlonproj/arlon/wiki/Arlon-Home)
-
-
-## Arlon core features
+[Read more about Arlon](https://github.com/arlonproj/arlon/wiki/Arlon-Home)
+**Read about the core Arlon features:**
 🚧 [Linked Mode](https://github.com/arlonproj/arlon/wiki/%5BFeature%5D-Linked-Mode)  
 ⛔ [Cloned Mode](https://github.com/arlonproj/arlon/wiki/%5BFeature%5D-Cloned-Mode)  
 ⛔ [Notifications](https://github.com/arlonproj/arlon/wiki/%5BFeature%5D-Notifications)  
 ⛔ [Diff and Pre-flight Checks](https://github.com/arlonproj/arlon/wiki/%5BFeature%5D-Diff-&-Pre-Flight-Checks)  
 ⛔ [Enforcement Modes](https://github.com/arlonproj/arlon/wiki/%5BFeature%5D-Enforcement-&-Audit-Trails)
 
-### Issue Sizing and Time Estimates 
+### Want to help build Arlon or looking to understand when a feature will land?
+
+The table below contains the effort scope for issue sizing and time estimates 
 
 Name | Effort estimate in man weeks
 -- | --
