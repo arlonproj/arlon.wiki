@@ -41,7 +41,7 @@ Arlon allows you to define the cluster, your applications and all the Kubernetes
 
 Use the links below to navigate around the wiki. 
 
-[Read more about Arlon](https://github.com/arlonproj/arlon/wiki/Arlon-Home)
+[Read more about Arlon](https://github.com/arlonproj/arlon/wiki/About-Arlon)
 **Read about the core Arlon features:**
 🚧 [Linked Mode](https://github.com/arlonproj/arlon/wiki/%5BFeature%5D-Linked-Mode)  
 ⛔ [Cloned Mode](https://github.com/arlonproj/arlon/wiki/%5BFeature%5D-Cloned-Mode)  
