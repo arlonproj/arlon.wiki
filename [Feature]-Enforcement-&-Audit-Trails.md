@@ -17,24 +17,3 @@ Once a cluster is built a user should be able to change the clusters specific en
 For example, 10 clusters are built using ClusterSpec Prod-A with the enforcement mode "enforced" and a user wants to test a change on only one of the clusters. The user changes the single clusters enforcement mode to "monitored" meaning that they can make changes and will receive email notifications of the non-compliance but the change will not be reverted. Once they are done testing the change the user updates the ClusterSpec Prod-A and synchronizes it to all 10 clusters. They then change the enforcement mode back.
 
 
-
-### Audit
-Audit is a critical feature for enterprises and many industries require audit capabilities for compliance, and many businesses require it internally for security best practices. To ensure Arlon does not create a complicated audit environment with actions occurring in disparate tools Arlon will implement a strict audit capability, including events for:
-
-* All user invocations of the CLI including create cluster, update, delete. Profile create, update and delete. 
-* Changes to Arlon CRs made in the management clusters. 
-*  A "change" is detected, where a change is one of: 
-    * User edits a Arlon managed object on a cluster or in the management cluster. 
-    * A User updates Git. A user updates a ClusterSpec or Profile using Arlon CLI. 
-* When a user runs a Diff 
-
-The audit trail should contain details such as:
-* is detected and contain where the change is (GitRepo or Cluster)
-*  When ArgoCD Sync, replace, repair, prune actions are made, either manually or automated 
-* Audits should store a history of the Diff, at a minimum the actual Diff (which lines were not matching) 
-* Audit logs should be saved in Arlon and support sending the events to an external system via at a minimum web hook. 
-
-**Cluster Enforcement Mode & Audit Options**
-By default Enforced and Monitored mode clusters will automatically log audit events. Users need to optionally enable Audit for unmanaged clusters. 
-
-
