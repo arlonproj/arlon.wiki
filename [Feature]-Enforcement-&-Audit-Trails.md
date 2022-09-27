@@ -12,6 +12,12 @@ Monitored: Monitored acts as an overseer, looking for changes in Bundles, Profil
 
 Unmanaged: No automated drift management will be active. Users can manually invoke a Diff Analysis 
 
+## Changing Enforcement Modes
+Once a cluster is built a user should be able to change the clusters specific enforcement mode, such that it can be changed in real time at any time. 
+For example, 10 clusters are built using ClusterSpec Prod-A with the enforcement mode "enforced" and a user wants to test a change on only one of the clusters. The user changes the single clusters enforcement mode to "monitored" meaning that they can make changes and will receive email notifications of the non-compliance but the change will not be reverted. Once they are done testing the change the user updates the ClusterSpec Prod-A and synchronizes it to all 10 clusters. They then change the enforcement mode back.
+
+
+
 ### Audit
 Audit is a critical feature for enterprises and many industries require audit capabilities for compliance, and many businesses require it internally for security best practices. To ensure Arlon does not create a complicated audit environment with actions occurring in disparate tools Arlon will implement a strict audit capability, including events for:
 
