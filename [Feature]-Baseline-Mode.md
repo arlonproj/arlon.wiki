@@ -1,6 +1,6 @@
-Baseline mode allows a cluster to be built using a ClusterSpec and a Profile (optional), however the cluster, CAPI objects, and ArgoCD objects are setup such that the cluster acts as an independent object, changes in Git, or at the cluster result in no changes.
+Baseline mode allows a cluster to be built using a ClusterSpec and a Profile (optional) without being linked in anyway to the objects used. A Baseline Cluster is similar to a Cloned Cluster with one distinct difference, its intentionally built to operate outside of GitOps. To build the cluster Arlon needs to create the CAPI objects, and associated Apps, but it is not required that these objects are created in Git.  
 
-The deployment of the cluster will not be audited, no alerting and no enforcement. 
+The deployment of the cluster will not be audited, no alerting and no enforcement.
 
 Design options/open items 
  - [ ] There is the potential that the cluster could be created without using ArgoCD. 
