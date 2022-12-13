@@ -1,4 +1,4 @@
-Baseline mode allows a cluster to be built using a ClusterSpec and/or a Profile, however the cluster, CAPI objects, and ArgoCD objects are setup such that the cluster acts as an independent object, changes in Git, or at the cluster result in no changes.
+Baseline mode allows a cluster to be built using a ClusterSpec and a Profile (optional), however the cluster, CAPI objects, and ArgoCD objects are setup such that the cluster acts as an independent object, changes in Git, or at the cluster result in no changes.
 
 The deployment of the cluster will not be audited, no alerting and no enforcement. 
 
